@@ -5,6 +5,6 @@ and then associates it with the object expressed on the right-hand side of the e
 sign, in this case a floating-point object with value 98.6.
 
 Here, 
-`identifier` -> "temperature"
-`assignment statement` -> "="
-`object` -> "98.6"
+- `identifier` -> "temperature"
+- `assignment statement` -> "="
+- `object` -> "98.6"
